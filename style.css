@@ -1,0 +1,138 @@
+/* reset de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* style general */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+/* conteneur central */
+.conteneur {
+    width: 400px;
+    margin: 80px auto;
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid #ccc;
+}
+
+/* titres */
+h1 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+h2 {
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* labels */
+label {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+/* champs input */
+input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    margin-bottom: 5px;
+}
+
+/* bouton submit */
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 20px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+/* hover bouton */
+button:hover {
+    background-color: #555;
+}
+
+/* bouton deconnexion */
+.bouton-deconnexion {
+    display: inline-block;
+    padding: 8px 15px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 20px;
+}
+
+/* hover deconnexion */
+.bouton-deconnexion:hover {
+    background-color: #555;
+}
+
+/* message erreur */
+.erreur {
+    color: red;
+    margin-bottom: 15px;
+}
+
+/* message succes */
+.succes {
+    color: green;
+    margin-bottom: 15px;
+}
+
+/* nom developpeur */
+.developpeur {
+    margin-bottom: 20px;
+    font-size: 13px;
+    color: #777;
+}
+
+/* regles mot de passe */
+.regles {
+    margin-top: 8px;
+    margin-left: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+.regles li {
+    margin-bottom: 3px;
+}
+
+/* tableau historique */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: left;
+    font-size: 14px;
+}
+
+/* entete tableau */
+th {
+    background-color: #f0f0f0;
+}
+
+/* lien bas de page */
+a {
+    display: block;
+    margin-top: 15px;
+    color: #333;
+    font-size: 13px;
+}
